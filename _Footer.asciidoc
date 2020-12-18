@@ -1,0 +1,1 @@
+<iframe scrolling="no" frameborder="0" src="https://coinpot.co/mine/coinpottokens/?ref=47D709289211&mode=widget" style="overflow:hidden;width:324px;height:470px;"></iframe>
